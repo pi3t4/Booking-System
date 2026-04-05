@@ -1,0 +1,55 @@
+# =========================
+# Ruby
+# =========================
+*.gem
+*.rbc
+.bundle/
+vendor/bundle/
+log/
+tmp/
+coverage/
+.byebug_history
+
+# Ignore Ruby version managers
+.rbenv-vars
+.ruby-version
+.ruby-gemset
+
+# =========================
+# IDE / Editor
+# =========================
+
+# JetBrains (RubyMine, IntelliJ)
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Vim / Nano / Emacs
+*.swp
+*~
+*.bak
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Testing / Reports
+# =========================
+coverage/
+spec/reports/
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+
+# =========================
+# Logs
+# =========================
+*.log
